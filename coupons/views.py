@@ -1,10 +1,9 @@
 from rest_framework.views import APIView
 from rest_framework.response import Response
-from rest_framework import status, generics
+from rest_framework import status
 from django.utils import timezone
 from django.db import transaction
 import uuid
-
 from .models import Campaign, Coupon
 from .serializers import CampaignSerializer, CouponSerializer
 
